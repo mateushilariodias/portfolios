@@ -17,8 +17,10 @@ export const metadata: Metadata = {
   description: "Explore os trabalhos e experiências profissionais de Mateus Hilário Dias como ator, escritor, produtor cultural e desenvolvedor de sistemas.",
   keywords: [
     "Mateus Hilário Dias",
+    "Mateus Dias",
     "portfólio Mateus Dias",
     "ator Mateus Dias",
+    "ator Mateus Hilário Dias",
     "escritor",
     "produtor cultural",
     "desenvolvedor de sistemas",
